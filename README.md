@@ -1,8 +1,2 @@
 # CAR-data-analysis
 
-
-
-
-
-
-
